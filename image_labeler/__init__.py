@@ -1,0 +1,2 @@
+"""Desktop image labeling helpers."""
+

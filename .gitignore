@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+image_labeler/labels.csv
+image_labeler/captchas/*
+!image_labeler/captchas/.gitkeep
+image_labeler/*_predict_stdout.log
+image_labeler/*_predict_stderr.log
+image_labeler/crnn_train_stdout.log
+image_labeler/crnn_train_stderr.log
+image_labeler/fixed_cnn_train_stdout.log
+image_labeler/fixed_cnn_train_stderr.log
+image_labeler/labeler.log
+models/
